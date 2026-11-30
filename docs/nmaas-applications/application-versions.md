@@ -14,7 +14,7 @@
     |      changedetectionio     |          0.70.3          |    1.0.72   |      0.70.4      |  VNOC  |
     |          CheckCle          |          1.6.0-3         |    1.0.8    |        N/A       |  VNOC  |
     |           CodiMD           |           2.6.1          |    1.0.8    |       2.5.4      |  VNOC  |
-    |          Databasus         |          3.70.1          |    3.70.1   |        N/A       |  VNOC  |
+    |          Databasus         |          3.72.1          |    3.72.1   |        N/A       |  VNOC  |
     |      Debian repository     |            1.0           |    2.0.1    |        N/A       |  VNOC  |
     |      GP4L Orchestrator     |0.1.20-develop-rev-5a0e11f|    1.0.20   |        N/A       |  VNOC  |
     |           Grafana          |           6.5.2          |    2.0.1    |       6.7.6      |  VNOC  |
@@ -29,13 +29,13 @@
     |           Jenkins          |         2.568.1-1        |    5.9.49   |      2.580.3     |  VNOC  |
     |          Keycloak          |          26.8.1          |    0.22.0   |        N/A       |  VNOC  |
     |           Kuvasz           |           4.6.0          |    3.3.3    |        N/A       |  VNOC  |
-    |          LibreNMS          |         26.10.2-3        |    10.4.1   |        N/A       |  VNOC  |
+    |          LibreNMS          |          26.11.0         |    10.5.0   |        N/A       |  VNOC  |
     |            Maat            |           1.0.9          |    3.0.2    |        N/A       |  VNOC  |
     |          Metabase          |          62.3.5          |    1.0.42   |ux-3754-full-state|  VNOC  |
     |             N8n            |         1.123.31         |    1.1.2    |      stable      |  VNOC  |
     |             NAV            |           4.8.6          |    2.0.1    |        N/A       |  VNOC  |
     |           NetBox           |           4.7.5          |   8.3.105   |       4.7.6      |  VNOC  |
-    |      NetBox MCP Server     |          1.2.1-2         |    0.1.0    |        N/A       |  VNOC  |
+    |      NetBox MCP Server     |           1.4.0          |    0.1.2    |        N/A       |  VNOC  |
     |          Oxidized          |          0.30.1          |    3.0.2    |      0.38.0      |  VNOC  |
     |      perfSONAR Archive     |          5.3.0-5         |    1.1.2    |        N/A       |  VNOC  |
     |     perfSONAR Testpoint    |          5.2.4-3         | 0.2.6-beta.2|        N/A       |  VNOC  |

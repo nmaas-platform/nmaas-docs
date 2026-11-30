@@ -14,7 +14,7 @@ This is a continuously updated list of currently supported applications on nmaas
 |           [changedetectionio](https://docs.nmaas.eu/nmaas-applications/tutorials/changedetectionio/)          |          0.70.3          |    1.0.72   |
 |                    [CheckCle](https://docs.nmaas.eu/nmaas-applications/tutorials/checkcle/)                   |          1.6.0-3         |    1.0.8    |
 |                      [CodiMD](https://docs.nmaas.eu/nmaas-applications/tutorials/codimd/)                     |           2.6.1          |    1.0.8    |
-|                   [Databasus](https://docs.nmaas.eu/nmaas-applications/tutorials/databasus/)                  |          3.70.1          |    3.70.1   |
+|                   [Databasus](https://docs.nmaas.eu/nmaas-applications/tutorials/databasus/)                  |          3.72.1          |    3.72.1   |
 |           [Debian repository](https://docs.nmaas.eu/nmaas-applications/tutorials/debian-repository/)          |            1.0           |    2.0.1    |
 |           [GP4L Orchestrator](https://docs.nmaas.eu/nmaas-applications/tutorials/gp4l-orchestrator/)          |0.1.20-develop-rev-5a0e11f|    1.0.20   |
 |                     [Grafana](https://docs.nmaas.eu/nmaas-applications/tutorials/grafana/)                    |           6.5.2          |    2.0.1    |
@@ -29,13 +29,13 @@ This is a continuously updated list of currently supported applications on nmaas
 |                     [Jenkins](https://docs.nmaas.eu/nmaas-applications/tutorials/jenkins/)                    |         2.568.1-1        |    5.9.49   |
 |                    [Keycloak](https://docs.nmaas.eu/nmaas-applications/tutorials/keycloak/)                   |          26.8.1          |    0.22.0   |
 |                      [Kuvasz](https://docs.nmaas.eu/nmaas-applications/tutorials/kuvasz/)                     |           4.6.0          |    3.3.3    |
-|                    [LibreNMS](https://docs.nmaas.eu/nmaas-applications/tutorials/librenms/)                   |         26.10.2-3        |    10.4.1   |
+|                    [LibreNMS](https://docs.nmaas.eu/nmaas-applications/tutorials/librenms/)                   |          26.11.0         |    10.5.0   |
 |                        [Maat](https://docs.nmaas.eu/nmaas-applications/tutorials/maat/)                       |           1.0.9          |    3.0.2    |
 |                    [Metabase](https://docs.nmaas.eu/nmaas-applications/tutorials/metabase/)                   |          62.3.5          |    1.0.42   |
 |                         [N8n](https://docs.nmaas.eu/nmaas-applications/tutorials/n8n/)                        |         1.123.31         |    1.1.2    |
 |                         [NAV](https://docs.nmaas.eu/nmaas-applications/tutorials/nav/)                        |           4.8.6          |    2.0.1    |
 |                      [NetBox](https://docs.nmaas.eu/nmaas-applications/tutorials/netbox/)                     |           4.7.5          |   8.3.105   |
-|              [NetBox MCP Server](https://docs.nmaas.eu/nmaas-applications/tutorials/netbox-mcp/)              |          1.2.1-2         |    0.1.0    |
+|              [NetBox MCP Server](https://docs.nmaas.eu/nmaas-applications/tutorials/netbox-mcp/)              |           1.4.0          |    0.1.2    |
 |                    [Oxidized](https://docs.nmaas.eu/nmaas-applications/tutorials/oxidized/)                   |          0.30.1          |    3.0.2    |
 |           [perfSONAR Archive](https://docs.nmaas.eu/nmaas-applications/tutorials/perfsonar-archive/)          |          5.3.0-5         |    1.1.2    |
 |         [perfSONAR Testpoint](https://docs.nmaas.eu/nmaas-applications/tutorials/perfsonar-testpoint/)        |          5.2.4-3         | 0.2.6-beta.2|

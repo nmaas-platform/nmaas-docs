@@ -14,7 +14,7 @@
     |      changedetectionio     |          0.70.3          |    1.0.72   |      0.71.1      |  VNOC  |
     |          CheckCle          |          1.6.0-3         |    1.0.8    |        N/A       |  VNOC  |
     |           CodiMD           |           2.6.1          |    1.0.8    |       2.5.4      |  VNOC  |
-    |          Databasus         |          3.72.1          |    3.72.1   |        N/A       |  VNOC  |
+    |          Databasus         |          3.75.0          |    3.75.0   |        N/A       |  VNOC  |
     |      Debian repository     |            1.0           |    2.0.1    |        N/A       |  VNOC  |
     |      GP4L Orchestrator     |0.1.20-develop-rev-5a0e11f|    1.0.20   |        N/A       |  VNOC  |
     |           Grafana          |           6.5.2          |    2.0.1    |       6.7.6      |  VNOC  |
@@ -35,7 +35,7 @@
     |             N8n            |         1.123.31         |    1.1.2    |      stable      |  VNOC  |
     |             NAV            |           4.8.6          |    2.0.1    |        N/A       |  VNOC  |
     |           NetBox           |           4.7.5          |   8.3.105   |       4.7.6      |  VNOC  |
-    |      NetBox MCP Server     |           1.4.0          |    0.1.2    |        N/A       |  VNOC  |
+    |      NetBox MCP Server     |           1.5.0          |    0.1.3    |        N/A       |  VNOC  |
     |          Oxidized          |          0.30.1          |    3.0.2    |      0.38.0      |  VNOC  |
     |      perfSONAR Archive     |          5.3.0-5         |    1.1.2    |        N/A       |  VNOC  |
     |     perfSONAR Testpoint    |          5.2.4-3         | 0.2.6-beta.2|        N/A       |  VNOC  |

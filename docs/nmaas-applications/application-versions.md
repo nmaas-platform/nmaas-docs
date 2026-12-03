@@ -66,7 +66,7 @@
     |            Argus           |      2.9.1-3      |    0.8.3    |        N/A       |  VLAB  |
     |      Argus Zabbix Glue     |      0.1.2-2      |    0.1.0    |        N/A       |  VLAB  |
     |           Bastion          |       18.04       |    2.1.0    |        N/A       |  VLAB  |
-    |      changedetectionio     |      0.70.3-1     |   1.0.72-1  |      0.71.1      |  VLAB  |
+    |      changedetectionio     |      0.71.1-1     |   1.0.74-1  |      0.71.1      |  VLAB  |
     |          CheckCle          |      1.6.0-5      |    1.0.4    |        N/A       |  VLAB  |
     |           Checkle          |       1.4.0       |    1.0.1    |        N/A       |  VLAB  |
     |           CodiMD           |       2.5.3       |    1.0.4    |       2.5.4      |  VLAB  |

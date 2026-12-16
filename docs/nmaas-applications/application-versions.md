@@ -66,7 +66,7 @@
     |            Argus           |      2.9.1-3      |    0.8.3    |        N/A       |  VLAB  |
     |      Argus Zabbix Glue     |      0.1.2-2      |    0.1.0    |        N/A       |  VLAB  |
     |           Bastion          |       18.04       |    2.1.0    |        N/A       |  VLAB  |
-    |      changedetectionio     |      0.71.2-1     |   1.0.76-1  |      0.71.3      |  VLAB  |
+    |      changedetectionio     |      0.71.3-1     |   1.0.77-1  |      0.71.3      |  VLAB  |
     |          CheckCle          |      1.6.0-5      |    1.0.4    |        N/A       |  VLAB  |
     |           Checkle          |       1.4.0       |    1.0.1    |        N/A       |  VLAB  |
     |           CodiMD           |       2.5.3       |    1.0.4    |       2.5.4      |  VLAB  |
@@ -77,7 +77,7 @@
     |           Grafana          |       7.2.0       |    2.0.1    |      7.5.17      |  VLAB  |
     |           Grafana          |10.4.19-security-01|   7.0.14-1  |      10.4.9      |  VLAB  |
     |           Grafana          |      11.6.9-1     |   8.0.19-1  |      11.6.8      |  VLAB  |
-    |        Healthchecks        |   5.0.20261020-1  |   1.1.78-1  |        5.1       |  VLAB  |
+    |        Healthchecks        |   5.1.20261215-1  |   1.1.80-1  |        5.1       |  VLAB  |
     |           Icinga2          |       2.11.4      |    2.0.1    |        N/A       |  VLAB  |
     |          InfluxDB          |      1.8.10-3     |    5.0.0    |      1.8.10      |  VLAB  |
     |           Jenkins          |     2.580.1-2     |    5.9.68   |      2.580.3     |  VLAB  |
@@ -87,7 +87,7 @@
     |          LibreNMS          |        1.47       |    2.0.1    |        N/A       |  VLAB  |
     |            Maat            |      1.0.16-1     |    4.0.6    |        N/A       |  VLAB  |
     |           MailDev          |       3.0.0       |    1.2.5    |maildev@3.0.0-rc.3|  VLAB  |
-    |          Metabase          |       65.8.3      |   1.0.58-1  |ux-3754-full-state|  VLAB  |
+    |          Metabase          |       66.1.1      |   1.0.59-1  |ux-3754-full-state|  VLAB  |
     |           Moodle           |      5.0.1-1      |    26.0.4   |       list       |  VLAB  |
     |             N8n            |      1.123.31     |    1.1.2    |      stable      |  VLAB  |
     |             NAV            |       4.8.6       |    2.0.1    |        N/A       |  VLAB  |

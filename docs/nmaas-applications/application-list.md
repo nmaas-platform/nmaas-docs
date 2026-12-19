@@ -7,7 +7,7 @@ This is a continuously updated list of currently supported applications on nmaas
 |                 [Adminer](https://wiki.geant.org/display/NMAAS/NMaaS+Tools#NMaaSTools-Adminer)                |           6.3.1          |    3.0.27   |
 |                 [Apache Airflow](https://docs.nmaas.eu/nmaas-applications/tutorials/airflow/)                 |           3.2.0          |    1.21.0   |
 |                       [Argus](https://docs.nmaas.eu/nmaas-applications/tutorials/argus/)                      |          2.9.1-3         |    0.8.3    |
-|           [Argus Zabbix Glue](https://docs.nmaas.eu/nmaas-applications/tutorials/argus-zabbix-glue/)          |          0.1.2-2         |    0.1.0    |
+|           [Argus Zabbix Glue](https://docs.nmaas.eu/nmaas-applications/tutorials/argus-zabbix-glue/)          |          0.1.2-3         |    0.1.2    |
 |                     [Bastion](https://docs.nmaas.eu/nmaas-applications/tutorials/bastion/)                    |         20.04-v2         |    2.1.4    |
 |          [Bastion Web Server](https://docs.nmaas.eu/nmaas-applications/tutorials/bastion-webserver/)          |          22.04.2         |    1.0.2    |
 |                  [Booked](https://wiki.geant.org/display/NMAAS/NMaaS+Tools#NMaaSTools-Booked)                 |          2.8.6-3         |    3.1.4    |
@@ -35,7 +35,7 @@ This is a continuously updated list of currently supported applications on nmaas
 |                         [N8n](https://docs.nmaas.eu/nmaas-applications/tutorials/n8n/)                        |         1.123.31         |    1.1.2    |
 |                         [NAV](https://docs.nmaas.eu/nmaas-applications/tutorials/nav/)                        |           4.8.6          |    2.0.1    |
 |                      [NetBox](https://docs.nmaas.eu/nmaas-applications/tutorials/netbox/)                     |           4.7.5          |   8.3.105   |
-|              [NetBox MCP Server](https://docs.nmaas.eu/nmaas-applications/tutorials/netbox-mcp/)              |           1.5.0          |    0.1.3    |
+|              [NetBox MCP Server](https://docs.nmaas.eu/nmaas-applications/tutorials/netbox-mcp/)              |           1.6.0          |    0.1.4    |
 |                    [Oxidized](https://docs.nmaas.eu/nmaas-applications/tutorials/oxidized/)                   |          0.30.1          |    3.0.2    |
 |           [perfSONAR Archive](https://docs.nmaas.eu/nmaas-applications/tutorials/perfsonar-archive/)          |          5.3.0-5         |    1.1.2    |
 |         [perfSONAR Testpoint](https://docs.nmaas.eu/nmaas-applications/tutorials/perfsonar-testpoint/)        |          5.2.4-3         | 0.2.6-beta.2|
@@ -44,7 +44,7 @@ This is a continuously updated list of currently supported applications on nmaas
 |                  [Prometheus](https://docs.nmaas.eu/nmaas-applications/tutorials/prometheus/)                 |           3.8.0          |    4.0.13   |
 |[Prometheus Blackbox Exporter](https://docs.nmaas.eu/nmaas-applications/tutorials/prometheus-blackbox-exporter)|         0.28.0-1         |    11.9.1   |
 |                  [Routinator](https://docs.nmaas.eu/nmaas-applications/tutorials/routinator/)                 |           0.8.3          |    2.0.0    |
-|                   [SmokePing](https://docs.nmaas.eu/nmaas-applications/tutorials/smokeping/)                  |          2.9.0-8         |   1.0.3-2   |
+|                   [SmokePing](https://docs.nmaas.eu/nmaas-applications/tutorials/smokeping/)                  |          2.9.0-9         |    1.0.3    |
 |                    [Telegraf](https://docs.nmaas.eu/nmaas-applications/tutorials/telegraf)                    |          1.36.4          |    1.8.65   |
 |                       [Trino](https://docs.nmaas.eu/nmaas-applications/tutorials/trino/)                      |            484           |    1.45.0   |
 |                 [Uptime Kuma](https://docs.nmaas.eu/nmaas-applications/tutorials/uptime-kuma/)                |           2.5.9          |    4.0.11   |

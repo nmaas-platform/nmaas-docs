@@ -7,7 +7,7 @@
     |           Adminer          |           6.3.1          |    3.0.27   |       6.3.2      |  VNOC  |
     |       Apache Airflow       |           3.2.0          |    1.21.0   |     3.4.1rc1     |  VNOC  |
     |            Argus           |          2.9.1-3         |    0.8.3    |        N/A       |  VNOC  |
-    |      Argus Zabbix Glue     |          0.1.2-2         |    0.1.0    |        N/A       |  VNOC  |
+    |      Argus Zabbix Glue     |          0.1.2-3         |    0.1.2    |        N/A       |  VNOC  |
     |           Bastion          |         20.04-v2         |    2.1.4    |        N/A       |  VNOC  |
     |     Bastion Web Server     |          22.04.2         |    1.0.2    |        N/A       |  VNOC  |
     |           Booked           |          2.8.6-3         |    3.1.4    |        N/A       |  VNOC  |
@@ -35,7 +35,7 @@
     |             N8n            |         1.123.31         |    1.1.2    |      stable      |  VNOC  |
     |             NAV            |           4.8.6          |    2.0.1    |        N/A       |  VNOC  |
     |           NetBox           |           4.7.5          |   8.3.105   |       4.7.7      |  VNOC  |
-    |      NetBox MCP Server     |           1.5.0          |    0.1.3    |        N/A       |  VNOC  |
+    |      NetBox MCP Server     |           1.6.0          |    0.1.4    |        N/A       |  VNOC  |
     |          Oxidized          |          0.30.1          |    3.0.2    |       1.0.0      |  VNOC  |
     |      perfSONAR Archive     |          5.3.0-5         |    1.1.2    |        N/A       |  VNOC  |
     |     perfSONAR Testpoint    |          5.2.4-3         | 0.2.6-beta.2|        N/A       |  VNOC  |
@@ -44,7 +44,7 @@
     |         Prometheus         |           3.8.0          |    4.0.13   |       3.8.0      |  VNOC  |
     |Prometheus Blackbox Exporter|         0.28.0-1         |    11.9.1   |        N/A       |  VNOC  |
     |         Routinator         |           0.8.3          |    2.0.0    |      0.16.2      |  VNOC  |
-    |          SmokePing         |          2.9.0-8         |   1.0.3-2   |        N/A       |  VNOC  |
+    |          SmokePing         |          2.9.0-9         |    1.0.3    |        N/A       |  VNOC  |
     |          Telegraf          |          1.36.4          |    1.8.65   |      1.41.0      |  VNOC  |
     |            Trino           |            484           |    1.45.0   |        N/A       |  VNOC  |
     |         Uptime Kuma        |           2.5.9          |    4.0.11   |      1.23.13     |  VNOC  |

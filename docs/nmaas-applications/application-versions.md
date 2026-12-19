@@ -39,12 +39,12 @@
     |          Oxidized          |          0.30.1          |    3.0.2    |       1.0.0      |  VNOC  |
     |      perfSONAR Archive     |          5.3.0-5         |    1.1.2    |        N/A       |  VNOC  |
     |     perfSONAR Testpoint    |          5.2.4-3         | 0.2.6-beta.2|        N/A       |  VNOC  |
-    |          PgBackWeb         |           0.5.2          |    1.0.14   |       0.6.2      |  VNOC  |
+    |          PgBackWeb         |           0.6.2          |    1.0.15   |       0.6.2      |  VNOC  |
     |         PostgreSQL         |          17.6.0          |   16.7.26   |        N/A       |  VNOC  |
     |         Prometheus         |           3.8.0          |    4.0.13   |       3.8.0      |  VNOC  |
     |Prometheus Blackbox Exporter|         0.28.0-1         |    11.9.1   |        N/A       |  VNOC  |
     |         Routinator         |           0.8.3          |    2.0.0    |      0.16.2      |  VNOC  |
-    |          SmokePing         |          2.9.0-7         |    1.0.1    |        N/A       |  VNOC  |
+    |          SmokePing         |          2.9.0-8         |   1.0.3-2   |        N/A       |  VNOC  |
     |          Telegraf          |          1.36.4          |    1.8.65   |      1.41.0      |  VNOC  |
     |            Trino           |            484           |    1.45.0   |        N/A       |  VNOC  |
     |         Uptime Kuma        |           2.5.9          |    4.0.11   |      1.23.13     |  VNOC  |

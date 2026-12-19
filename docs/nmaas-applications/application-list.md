@@ -39,12 +39,12 @@ This is a continuously updated list of currently supported applications on nmaas
 |                    [Oxidized](https://docs.nmaas.eu/nmaas-applications/tutorials/oxidized/)                   |          0.30.1          |    3.0.2    |
 |           [perfSONAR Archive](https://docs.nmaas.eu/nmaas-applications/tutorials/perfsonar-archive/)          |          5.3.0-5         |    1.1.2    |
 |         [perfSONAR Testpoint](https://docs.nmaas.eu/nmaas-applications/tutorials/perfsonar-testpoint/)        |          5.2.4-3         | 0.2.6-beta.2|
-|                   [PgBackWeb](https://docs.nmaas.eu/nmaas-applications/tutorials/pgbackweb/)                  |           0.5.2          |    1.0.14   |
+|                   [PgBackWeb](https://docs.nmaas.eu/nmaas-applications/tutorials/pgbackweb/)                  |           0.6.2          |    1.0.15   |
 |                   [PostgreSQL](https://wiki.geant.org/display/NMAAS/NMaaS+Tools#PostgreSQL)                   |          17.6.0          |   16.7.26   |
 |                  [Prometheus](https://docs.nmaas.eu/nmaas-applications/tutorials/prometheus/)                 |           3.8.0          |    4.0.13   |
 |[Prometheus Blackbox Exporter](https://docs.nmaas.eu/nmaas-applications/tutorials/prometheus-blackbox-exporter)|         0.28.0-1         |    11.9.1   |
 |                  [Routinator](https://docs.nmaas.eu/nmaas-applications/tutorials/routinator/)                 |           0.8.3          |    2.0.0    |
-|                   [SmokePing](https://docs.nmaas.eu/nmaas-applications/tutorials/smokeping/)                  |          2.9.0-7         |    1.0.1    |
+|                   [SmokePing](https://docs.nmaas.eu/nmaas-applications/tutorials/smokeping/)                  |          2.9.0-8         |   1.0.3-2   |
 |                    [Telegraf](https://docs.nmaas.eu/nmaas-applications/tutorials/telegraf)                    |          1.36.4          |    1.8.65   |
 |                       [Trino](https://docs.nmaas.eu/nmaas-applications/tutorials/trino/)                      |            484           |    1.45.0   |
 |                 [Uptime Kuma](https://docs.nmaas.eu/nmaas-applications/tutorials/uptime-kuma/)                |           2.5.9          |    4.0.11   |
